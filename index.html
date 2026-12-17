@@ -1,231 +1,348 @@
 <!DOCTYPE html>
-<html>
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <link rel="stylesheet" href="css/style2.css">
-        <title>Hein Linn Htet</title>
-    </head>
-    <body>
-        <header>Hein Linn Htet</header>
-        <nav class="nav">
-            <a class="box" href="#home">
-                <img class="icon-img" src="images/aboutmeIcon.png" alt="Home" title="Home" />
-                About Me
-            </a>
-            <a class="box" href="#education">
-                <img class="icon-img" src="images/educationIcon-removebg-preview.png" alt="Education" title="Education" />
-                Education
-            </a>
-            <a class="box" href="#projects">
-                <img class="icon-img" src="images/indexIcon.png" alt="Projects" title="Projects" />
-                Projects
-            </a>
-        </nav>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hein Linn Htet | Game Developer &amp; Software Engineer</title>
+    <meta name="description" content="Portfolio of Hein Linn Htet, a game developer and software engineer studying Game Development and Technology at Nanyang Polytechnic.">
+    <meta name="theme-color" content="#0A1536">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%23101F4B'/%3E%3Cpath d='M18 14v36M46 14v36M18 32h28' stroke='%23F98125' stroke-width='7' stroke-linecap='square' fill='none'/%3E%3C/svg%3E">
 
-        <!-- ======================================================= HOME ======================================================= -->
-        <section id="home" class="page-section">
-            <section class="indexintro">
-                <p>Hello! My name is Hein!</p>
-                <p>Game Developer / Software Engineer. Currently a 3rd year student at Nanyang Polytechnic</p>
-            </section>
-            <div class="indexmaincontent">
-                <section class="indextext">
-                    <p>Email: hlinnhtet2006@gmail.com</p>
-                    <p>SG Phone : +65 84650411</p>
-                    <p>MM Phone : +959 755585670</p>
-                    <p>Programming Languages: C++, C#, Python, Java</p>
-                </section>
-                <section class="indexportrait">
-                    <img class="portrait" src="images/face.jpg" alt="portrait" title="portrait" />
-                </section>
+    <!-- Body font (Hanken Grotesk). Headings use Boska, which css/style2.css loads from font/Boska-Regular.ttf -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&amp;display=swap">
+
+    <link rel="stylesheet" href="css/style2.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+        <div class="container site-header__inner">
+            <a class="wordmark" href="#about">Hein Linn Htet</a>
+            <nav aria-label="Main">
+                <ul class="nav">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#education">Education</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+
+        <!-- ======================================================= ABOUT ======================================================= -->
+        <section class="hero" id="about">
+            <div class="container hero__inner">
+                <div class="hero__text">
+                    <h1 class="hero__name">Hein Linn Htet</h1>
+                    <p class="hero__role">Game Developer / Software Engineer</p>
+                    <p class="hero__intro">Hello! My name is Hein. I’m a 3rd-year student at Nanyang Polytechnic, studying Game Development and Technology.</p>
+
+                    <div class="hero__actions">
+                        <a class="btn btn--solid" href="#projects">View projects</a>
+                        <a class="btn btn--line" href="mailto:hlinnhtet2006@gmail.com">Email me</a>
+                    </div>
+
+                    <div class="langs">
+                        <p class="langs__label">Programming languages</p>
+                        <ul class="langs__list">
+                            <li>C++</li>
+                            <li>C#</li>
+                            <li>Python</li>
+                            <li>Java</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <figure class="hero__portrait">
+                    <img src="images/face.jpg" alt="Portrait of Hein Linn Htet">
+                </figure>
             </div>
         </section>
 
         <!-- ======================================================= EDUCATION ======================================================= -->
-        <section id="education" class="page-section">
-            <h1 class="section-title">Education</h1>
-            <div class="tabs">
-                <input type="radio" class="tabradio" checked="checked" name="tabs" id="prisecsch" />
-                <label for="prisecsch" class="edulab">Primary and Secondary School</label>
-                <div id="tab-content2" class="edutabcon">
-                    <section class="edutop"><h1>Lumbini Academy</h1></section>
-                    <section class="eduleft">
-                        <div class="logo">
-                            <a href="https://lumbini.edu.mm/"><img class="schlogo" src="images/lumbinilogo.png" alt="Lumbini Logo" title="Lumbini Logo" /></a>
-                        </div>
-                    </section>
-                    <section class="edumid">
-                        <p>
-                            Lumbini Academy is a school in Thingangyun, Yangon, Myanmar founded in 2008.<br>
-                            I studied at Lumbini Academy for a decade from kg to 8th grade. The school provides education for primary, secondary and high school
-                            that aligns with the Myanmar school system.
-                        </p>
-                    </section>
-                    <section class="eduright">
-                        <h1>CCAs</h1>
-                        <h5>Football</h5>
-                        <p>
-                            There was no cca until 4th grade so my primary school years are without a cca.
-                            I joined the football club on year 5, was on the weekly training sessions and got in the first team during year 7,
-                            but I didn't get to play any official matches since after I got in the first team the school closed physical classes
-                            and activities due to covid-19 and political reasons. So I didn't get to play for the school team.
-                        </p>
-                        <h5>Councelling</h5>
-                        <p>
-                            I was one of the founding members of the councelling club. Created by me and my classmates/friends.
-                            I was incharge of the letter box, where students send us letters confessing or asking for advice
-                            and we reply back to them with another letter.
-                        </p>
-                    </section>
-                </div>
+        <section class="section section--paper" id="education" aria-labelledby="education-title">
+            <div class="container">
+                <h2 class="section__title" id="education-title">Education</h2>
+                <p class="section__lead">The schools I have attended, and the CCAs I took part in along the way.</p>
 
-                <input type="radio" class="tabradio" name="tabs" id="highsch" />
-                <label for="highsch" class="edulab">High School</label>
-                <div id="tab-content3" class="edutabcon">
-                    <section class="edutop"><h1>GIC</h1></section>
-                    <section class="eduleft">
-                        <div class="logo">
-                            <a href="https://gic.edu.mm/"><img class="schlogo" src="images/giclogo.png" alt="GIC Logo" title="GIC Logo" /></a>
-                        </div>
-                    </section>
-                    <section class="edumid">
-                        <p>
-                            After finishing 8th grade in Myanmar, most students decide on choosing the government course or the IGCSE O levels.
-                            I chose O levels and had to switch school to attend. A friend of mine found GIC initially and asked me to attend also,
-                            which is how I got into this school. Even though I was there for a little under a year, I enjoyed my time and made new friends.
-                        </p>
-                    </section>
-                    <section class="eduright">
-                        <h1>CCAs</h1>
-                        <h5>Football</h5>
-                        <p>
-                            I was only there for a year so I didn't really have much time for CCA, but I still joined the football cca.
-                            Played in an annual GIC school tournament and was in the school team. Since the school was new, the tournament
-                            started the football club so I was one of the first members of the club.
-                        </p>
-                    </section>
-                </div>
+                <ol class="timeline">
 
-                <input type="radio" class="tabradio" name="tabs" id="poly" />
-                <label for="poly" class="edulab">Polytechnic</label>
-                <div id="tab-content4" class="edutabcon">
-                    <section class="edutop"><h1>Nanyang Polytechnics</h1></section>
-                    <section class="eduleft">
-                        <div class="logo">
-                            <a href="https://www.nyp.edu.sg/eae"><img class="schlogo" src="images/nyplogo.png" alt="NYP Logo" title="NYP Logo" /></a>
+                    <li class="stop stop--now">
+                        <div class="stop__body">
+                            <div class="stop__when">
+                                <p class="stop__period">Now</p>
+                                <p class="stop__length">Year 3</p>
+                            </div>
+                            <div class="stop__head">
+                                <div>
+                                    <h3 class="stop__title">Nanyang Polytechnic</h3>
+                                    <p class="stop__course">Game Development and Technology</p>
+                                </div>
+                                <a class="stop__logo" href="https://www.nyp.edu.sg/eae" target="_blank" rel="noopener noreferrer" title="Visit the Nanyang Polytechnic website">
+                                    <img src="images/nyplogo.png" alt="Nanyang Polytechnic logo">
+                                </a>
+                            </div>
+                            <p class="stop__text">
+                                Initially, I had no plans to study in Singapore. It was a last-minute decision because of the political situation in Myanmar.
+                                I was scared at first, as it was my first time living alone and the people around me were unfamiliar.
+                                But I got used to it, and now I’m comfortable at NYP and in Singapore.
+                            </p>
+                            <h4 class="stop__subhead">CCAs</h4>
+                            <ul class="ccas">
+                                <li class="cca">
+                                    <h5 class="cca__name">Football</h5>
+                                    <p class="cca__text">
+                                        Although I didn’t make the first team, I joined the recreational squad and took part in inter-school tournaments.
+                                        I have met many people with similar interests, which got me playing football outside of school as well.
+                                    </p>
+                                </li>
+                                <li class="cca">
+                                    <h5 class="cca__name">Mind Sports</h5>
+                                    <p class="cca__text">
+                                        The club has two sections, International Chess and Chinese Chess, and I joined the International Chess section.
+                                        I had stopped playing chess for years until this CCA sparked my interest again.
+                                    </p>
+                                </li>
+                                <li class="cca">
+                                    <h5 class="cca__name">National Day Parade</h5>
+                                    <p class="cca__text">
+                                        An annual celebration of Singapore’s National Day. I joined as a motivator, which meant four months of
+                                        weekly training leading up to the actual National Day.
+                                    </p>
+                                </li>
+                            </ul>
                         </div>
-                    </section>
-                    <section class="edumid">
-                        <p>
-                            I'm now currently studying in Nanyang Polytechnics in year 3 under Game Development and Technology. Initially I had no plans
-                            to come to Singapore to study. It was a last minute plan due to the political situation of Myanmar. I was scared at first,
-                            it was my first time living alone and people around me were unfamiliar. But I got used to it and now I'm comfortable with NYP and Singapore.
-                        </p>
-                    </section>
-                    <section class="eduright">
-                        <h1>CCAs</h1>
-                        <h5>Football</h5>
-                        <p>
-                            Although I didn't get into the first team, I still joined the recreational squad and joined Inter school game tournaments.
-							I have met a lot of people with similar interests, which got me playing football outside of school.
-                        </p>
-                        <h5>Mind Sports</h5>
-                        <section class="chesstext">
-                            <p>
-                                The club has 2 sections, International chess and Chinese chess. I went for the International chess section.
-                                I stopped playing chess for years, until this cca sparked my interest again.
+                    </li>
+
+                    <li class="stop">
+                        <div class="stop__body">
+                            <div class="stop__when">
+                                <p class="stop__period">After 8th grade</p>
+                                <p class="stop__length">Under a year</p>
+                            </div>
+                            <div class="stop__head">
+                                <div>
+                                    <h3 class="stop__title">GIC</h3>
+                                    <p class="stop__course">IGCSE O Levels</p>
+                                </div>
+                                <a class="stop__logo" href="https://gic.edu.mm/" target="_blank" rel="noopener noreferrer" title="Visit the GIC website">
+                                    <img src="images/giclogo.png" alt="GIC logo">
+                                </a>
+                            </div>
+                            <p class="stop__text">
+                                After finishing 8th grade in Myanmar, most students choose either the government course or the IGCSE O Levels.
+                                I chose O Levels, which meant switching schools. A friend of mine found GIC first and asked me to attend as well,
+                                which is how I ended up there. Although I was there for a little under a year, I enjoyed my time and made new friends.
                             </p>
-                        </section>
-						<h5>National Day Parade</h5>
-                            <p>
-                                Annual celebration of Singapore's National Day, I joined as a motivator for the event which was a 4 months of weekly training till
-								the actual National Day.
+                            <h4 class="stop__subhead">CCAs</h4>
+                            <ul class="ccas ccas--single">
+                                <li class="cca">
+                                    <h5 class="cca__name">Football</h5>
+                                    <p class="cca__text">
+                                        I was only there for a year, so I didn’t have much time for CCAs, but I still joined the football CCA.
+                                        I played in the annual GIC school tournament as part of the school team. Since the school was new,
+                                        the football club was started because of the tournament, so I was one of its first members.
+                                    </p>
+                                </li>
+                            </ul>
+                        </div>
+                    </li>
+
+                    <li class="stop">
+                        <div class="stop__body">
+                            <div class="stop__when">
+                                <p class="stop__period">Kindergarten to 8th grade</p>
+                                <p class="stop__length">10 years</p>
+                            </div>
+                            <div class="stop__head">
+                                <div>
+                                    <h3 class="stop__title">Lumbini Academy</h3>
+                                    <p class="stop__course">Primary and secondary school</p>
+                                </div>
+                                <a class="stop__logo" href="https://lumbini.edu.mm/" target="_blank" rel="noopener noreferrer" title="Visit the Lumbini Academy website">
+                                    <img src="images/lumbinilogo.png" alt="Lumbini Academy logo">
+                                </a>
+                            </div>
+                            <p class="stop__text">
+                                Lumbini Academy is a school in Thingangyun, Yangon, Myanmar, founded in 2008. I studied there for a decade,
+                                from kindergarten to 8th grade. The school provides primary, secondary and high school education that aligns
+                                with the Myanmar school system.
                             </p>
-                    </section>
-                </div>
+                            <h4 class="stop__subhead">CCAs</h4>
+                            <ul class="ccas">
+                                <li class="cca">
+                                    <h5 class="cca__name">Football</h5>
+                                    <p class="cca__text">
+                                        There were no CCAs until 4th grade, so I had none in my primary school years. I joined the football club in
+                                        5th grade and trained weekly, and I made the first team in 7th grade. I never played an official match for the
+                                        school, though: soon after I joined the first team, the school closed physical classes and activities because
+                                        of COVID-19 and political reasons.
+                                    </p>
+                                </li>
+                                <li class="cca">
+                                    <h5 class="cca__name">Counselling Club</h5>
+                                    <p class="cca__text">
+                                        I was one of the founding members, together with my classmates and friends. I was in charge of the letter box,
+                                        where students sent us letters confessing or asking for advice, and we replied to each of them with a letter.
+                                    </p>
+                                </li>
+                            </ul>
+                        </div>
+                    </li>
+
+                </ol>
             </div>
         </section>
 
         <!-- ======================================================= PROJECTS ======================================================= -->
-        <section id="projects" class="page-section">
-            <h1 class="section-title">Projects</h1>
-            <div class="abmegrid">
-                <div class="family">
-                    <section class="abmepic">
-                        <iframe class="abemeconpic" src="https://www.youtube.com/embed/o3_PzxyGgt4?si=Wi0QrA_-iXYIxy3y" title="Unity Physics" allowfullscreen></iframe>
-                    </section>
-                    <section class="abmetext">
-                        <h3>Unity</h3>
-                        <p>
-							Most of my experiences with game development is from unity, have over a dozen projects using it. This is one of my school projects on Unity
-							showing the use of the physics inside the engine.
-						</p>
-                    </section>
-                </div>
-                <div class="inspiration">
-                    <section class="abmepic">
-                        <iframe class="abemeconpic" src="https://www.youtube.com/embed/XdZrbT6nLrk?si=6ldHqJHS3XCrou_j" title="Multiplayer" allowfullscreen></iframe>
-                    </section>
-                    <section class="abmetext">
-                        <h3>Multiplayer Games</h3>
-                        <p>
-							I have experiences in using Unity Net Code, connect to Unity and Unreal Engine with Playfab. Experiences with MariaDB and C++ database coding.
-							This is one of the projects I made with Untiy Net Code for a multiplayer io game.
-						</p>
-                    </section>
-                </div>
-                <div class="strength">
-                    <section class="abmepic">
-                        <iframe class="abemeconpic" src="https://www.youtube.com/embed/kPBl6fYYccc?si=1bo5DtfJP_XGOXKf" title="OpenGL" allowfullscreen></iframe>
-                    </section>
-                    <section class="abmetext">
-                        <h3>OpenGL/C++</h3>
-                        <p>
-							I have done 2D and 3D modeling and lighting with OpenGL. Implemented sprite animations, ui, sound, gameplay mechanics using OpenGL C++.
-							This is one of the projects I have made, an ai simulation with multiple ai troops and interactions with gameplay post office system.
-						</p>
-                    </section>
-                </div>
-                <div class="weakness">
-                    <section class="abmepic">
-                        <iframe class="abemeconpic" src="https://www.youtube.com/embed/0kCHwv10koc?si=aJyTfyCfJXFxEztk" title="Game Trailer" allowfullscreen></iframe>
-                    </section>
-                    <section class="abmetext">
-                        <h3>Team Projects</h3>
-                        <p>
-							I have done a lot of team work projects from school and outside of school. This is one of the team projects I have been a part of.
-							The game is based on preparing for a festival, National Day Parade of Singapore. Worked with a team of 4 memebers which I was the leader of.
-							Done with the Unity game engine.
-						</p>
-                    </section>
-                </div>
-                <div class="mobile">
-                    <section class="abmepic">
-                        <iframe class="abemeconpic" src="https://www.youtube.com/embed/8Hbki6JH7ow?si=9TzGsvIKhvxJCpJt" title="Mobile Game" allowfullscreen></iframe>
-                    </section>
-                    <section class="abmetext">
-                        <h3>Android/Mobile</h3>
-                        <p>
-                            For this mobile game I used Android Studio with Java, developed as a 2 man team. I was responsible for enemy logic including A* path finding and boss mechanics,
-                            sounds, environmental objects such as power ups and walls, collision between projectiles and characters, leaderboard system, win/lose screens and score calculations.
+        <section class="section section--night" id="projects" aria-labelledby="projects-title">
+            <div class="container">
+                <h2 class="section__title" id="projects-title">Projects</h2>
+                <p class="section__lead">Six projects across game engines, graphics, multiplayer and mobile.</p>
+
+                <!--
+                    To add a result or lesson learned to a project, copy this row into its <dl class="facts">:
+                    <div class="facts__row"><dt>Result</dt><dd>What you achieved or learned.</dd></div>
+                -->
+                <div class="projects">
+
+                    <article class="project">
+                        <div class="project__video">
+                            <iframe src="https://www.youtube.com/embed/o3_PzxyGgt4?rel=0" title="Unity physics project video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        </div>
+                        <h3 class="project__title">Unity physics</h3>
+                        <p class="project__text">
+                            Most of my game development experience comes from Unity, and I have built over a dozen projects with it.
+                            This is one of my school projects, showing the use of physics inside the engine.
                         </p>
-                    </section>
-                </div>
-                <div class="shader">
-                    <section class="abmepic">
-                        <iframe class="abemeconpic" src="https://www.youtube.com/embed/IYeefAsOYF4?si=RM0b-fFmzobT5q6c" title="Shader" allowfullscreen></iframe>
-                    </section>
-                    <section class="abmetext">
-                        <h3>Shaders</h3>
-                        <p>
-							I have done projects with both HLSL, Unity Shader Graphs with Post Processing Effects, with a bit of shader experience in OpenGL.
-						</p>
-                    </section>
+                        <dl class="facts">
+                            <div class="facts__row"><dt>Built with</dt><dd>Unity</dd></div>
+                            <div class="facts__row"><dt>Context</dt><dd>School project</dd></div>
+                        </dl>
+                        <a class="project__link" href="https://www.youtube.com/watch?v=o3_PzxyGgt4" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+                    </article>
+
+                    <article class="project">
+                        <div class="project__video">
+                            <iframe src="https://www.youtube.com/embed/XdZrbT6nLrk?rel=0" title="Multiplayer game project video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        </div>
+                        <h3 class="project__title">Multiplayer .io game</h3>
+                        <p class="project__text">
+                            A multiplayer .io game made with Unity Netcode. I also have experience connecting Unity and Unreal Engine
+                            to PlayFab, and working with MariaDB and C++ database code.
+                        </p>
+                        <dl class="facts">
+                            <div class="facts__row"><dt>Built with</dt><dd>Unity Netcode</dd></div>
+                        </dl>
+                        <a class="project__link" href="https://www.youtube.com/watch?v=XdZrbT6nLrk" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+                    </article>
+
+                    <article class="project">
+                        <div class="project__video">
+                            <iframe src="https://www.youtube.com/embed/kPBl6fYYccc?rel=0" title="OpenGL AI simulation project video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        </div>
+                        <h3 class="project__title">AI simulation in OpenGL</h3>
+                        <p class="project__text">
+                            I have done 2D and 3D modelling and lighting with OpenGL, and implemented sprite animations, UI, sound and
+                            gameplay mechanics in C++. This project is an AI simulation with multiple AI troops, using a gameplay post
+                            office system for interactions.
+                        </p>
+                        <dl class="facts">
+                            <div class="facts__row"><dt>Built with</dt><dd>C++, OpenGL</dd></div>
+                        </dl>
+                        <a class="project__link" href="https://www.youtube.com/watch?v=kPBl6fYYccc" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+                    </article>
+
+                    <article class="project">
+                        <div class="project__video">
+                            <iframe src="https://www.youtube.com/embed/0kCHwv10koc?rel=0" title="National Day Parade game trailer" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        </div>
+                        <h3 class="project__title">National Day Parade game</h3>
+                        <p class="project__text">
+                            I have worked on many team projects, in school and outside it. This is one of them: a game based on
+                            preparing for a festival, Singapore’s National Day Parade.
+                        </p>
+                        <dl class="facts">
+                            <div class="facts__row"><dt>Team</dt><dd>Four members, and I was the team leader</dd></div>
+                            <div class="facts__row"><dt>Built with</dt><dd>Unity</dd></div>
+                        </dl>
+                        <a class="project__link" href="https://www.youtube.com/watch?v=0kCHwv10koc" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+                    </article>
+
+                    <article class="project">
+                        <div class="project__video">
+                            <iframe src="https://www.youtube.com/embed/8Hbki6JH7ow?rel=0" title="Android mobile game project video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        </div>
+                        <h3 class="project__title">Android mobile game</h3>
+                        <p class="project__text">A mobile game built in Android Studio with Java, developed as a two-person team.</p>
+                        <dl class="facts">
+                            <div class="facts__row"><dt>Team</dt><dd>Two people</dd></div>
+                            <div class="facts__row"><dt>Built with</dt><dd>Android Studio, Java</dd></div>
+                            <div class="facts__row">
+                                <dt>My part</dt>
+                                <dd>
+                                    <ul class="facts__list">
+                                        <li>Enemy logic, including A* pathfinding and boss mechanics</li>
+                                        <li>Sound</li>
+                                        <li>Environmental objects such as power-ups and walls</li>
+                                        <li>Collision between projectiles and characters</li>
+                                        <li>Leaderboard system, win/lose screens and score calculation</li>
+                                    </ul>
+                                </dd>
+                            </div>
+                        </dl>
+                        <a class="project__link" href="https://www.youtube.com/watch?v=8Hbki6JH7ow" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+                    </article>
+
+                    <article class="project">
+                        <div class="project__video">
+                            <iframe src="https://www.youtube.com/embed/IYeefAsOYF4?rel=0" title="Shader project video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        </div>
+                        <h3 class="project__title">Shaders and post-processing</h3>
+                        <p class="project__text">
+                            I have built shaders in both HLSL and Unity Shader Graph, together with post-processing effects,
+                            and I have some shader experience in OpenGL.
+                        </p>
+                        <dl class="facts">
+                            <div class="facts__row"><dt>Built with</dt><dd>HLSL, Unity Shader Graph</dd></div>
+                        </dl>
+                        <a class="project__link" href="https://www.youtube.com/watch?v=IYeefAsOYF4" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+                    </article>
+
                 </div>
             </div>
         </section>
 
-        <footer>Hein Linn Htet</footer>
-    </body>
+        <!-- ======================================================= CONTACT ======================================================= -->
+        <section class="section section--deep" id="contact" aria-labelledby="contact-title">
+            <div class="container">
+                <h2 class="section__title" id="contact-title">Contact</h2>
+                <a class="contact__email" href="mailto:hlinnhtet2006@gmail.com">hlinnhtet2006@gmail.com</a>
+                <dl class="contact__phones">
+                    <div>
+                        <dt>Singapore</dt>
+                        <dd><a href="tel:+6584650411">+65 8465 0411</a></dd>
+                    </div>
+                    <div>
+                        <dt>Myanmar</dt>
+                        <dd><a href="tel:+959755585670">+959 755 585 670</a></dd>
+                    </div>
+                </dl>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container site-footer__inner">
+            <p>© 2026 Hein Linn Htet</p>
+            <a href="#about">Back to top</a>
+        </div>
+    </footer>
+</body>
 </html>
